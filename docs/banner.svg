@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">Respeak</title>
+  <desc id="d">Dub a video into another language on your own machine.</desc>
+
+  <rect width="1920" height="1080" fill="#12161b"/>
+
+  <!-- The mark, the same geometry as static/images/mark.svg (a 32-unit box), scaled 24x. -->
+  <g transform="translate(170 156) scale(24)">
+    <rect x="14.8" y="9" width="2.4" height="14" rx="1.2" fill="#f2f5f8"/>
+    <g fill="none" stroke-linecap="round" stroke-width="2.6">
+      <path d="M10.5 11.5a6 6 0 0 0 0 9" stroke="#f2f5f8"/>
+      <path d="M21.5 11.5a6 6 0 0 1 0 9" stroke="#ffc93c"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-width="2">
+      <path d="M6.3 8.6a10.5 10.5 0 0 0 0 14.8" stroke="#f2f5f8" opacity=".4"/>
+      <path d="M25.7 8.6a10.5 10.5 0 0 1 0 14.8" stroke="#ffc93c" opacity=".5"/>
+    </g>
+  </g>
+
+  <g font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <text x="990" y="530" font-size="170" font-weight="600" letter-spacing="-3" fill="#f2f5f8">Respeak</text>
+    <text x="994" y="612" font-size="40" fill="#949eaa">Dub a video into another language</text>
+    <text x="994" y="664" font-size="40" fill="#949eaa">on your own machine.</text>
+  </g>
+</svg>
