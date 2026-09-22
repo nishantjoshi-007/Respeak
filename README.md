@@ -1,6 +1,6 @@
 # Respeak
 
-[![CI](https://github.com/nishantjoshi-007/DubBuddy/actions/workflows/ci.yml/badge.svg)](https://github.com/nishantjoshi-007/DubBuddy/actions/workflows/ci.yml)
+[![CI](https://github.com/nishantjoshi-007/Respeak/actions/workflows/ci.yml/badge.svg)](https://github.com/nishantjoshi-007/Respeak/actions/workflows/ci.yml)
 
 Dub any video into another language on your own machine.
 
@@ -23,7 +23,7 @@ run it; there is no package to install. Contributions are welcome; see [Contribu
 ## Run with Docker (recommended)
 
 ```bash
-git clone https://github.com/nishantjoshi-007/DubBuddy.git respeak
+git clone https://github.com/nishantjoshi-007/Respeak.git respeak
 cd respeak
 mkdir -p data          # so the bind mount is owned by you, not root
 docker compose up

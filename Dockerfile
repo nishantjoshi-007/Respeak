@@ -58,7 +58,7 @@ FROM ${BASE_IMAGE} AS runtime
 
 LABEL org.opencontainers.image.title="Respeak" \
       org.opencontainers.image.description="Dub any video into another language on your own machine." \
-      org.opencontainers.image.source="https://github.com/nishantjoshi-007/DubBuddy" \
+      org.opencontainers.image.source="https://github.com/nishantjoshi-007/Respeak" \
       org.opencontainers.image.licenses="MIT"
 
 ARG PREWARM=0
